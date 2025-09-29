@@ -1,0 +1,24 @@
+{
+ 
+  "name": "my-ai-pr-reviewer",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "AI PR reviewer action - original implementation inspired by public projects",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "lint": "eslint . || true"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@octokit/rest": "^19.0.0",
+    "node-fetch": "^3.3.2",
+    "openai": "^4.0.0",
+    "dotenv": "^16.0.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.0.0"
+  }
+}
